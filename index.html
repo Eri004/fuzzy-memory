@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienestar Digital | Tu Equilibrio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">Zen<span>Digital</span></div>
+            <ul>
+                <li><a href="#dashboard">Estadísticas</a></li>
+                <li><a href="#tips">Consejos</a></li>
+                <li><a href="#about">Acerca de</a></li>
+                <li>
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema">
+                        <span class="icon">🌙</span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div class="hero-content">
+                <h1>Recupera tu tiempo, <br>encuentra tu <span>equilibrio</span>.</h1>
+                <p>Analiza tus hábitos digitales y toma el control de tu vida fuera de la pantalla.</p>
+                <a href="#dashboard" class="btn-primary">Ver mis estadísticas</a>
+            </div>
+            <div class="hero-visual">
+                <div class="abstract-shape"></div>
+            </div>
+        </section>
+
+        <section id="dashboard" class="dashboard container">
+            <div class="section-header">
+                <h2>Tu Tiempo en Pantalla</h2>
+                <p>Resumen diario de actividad de hoy</p>
+            </div>
+
+            <div class="stats-grid">
+                <!-- Gráfica de Barras Horizontales -->
+                <div class="card chart-card">
+                    <h3>Uso por Aplicación</h3>
+                    <div class="bar-chart">
+                        <div class="bar-group">
+                            <div class="bar-info">
+                                <span>Instagram</span>
+                                <span>2h 15m</span>
+                            </div>
+                            <div class="bar-wrapper">
+                                <div class="bar-fill" style="width: 85%; background: linear-gradient(90deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);"></div>
+                            </div>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar-info">
+                                <span>WhatsApp</span>
+                                <span>1h 45m</span>
+                            </div>
+                            <div class="bar-wrapper">
+                                <div class="bar-fill" style="width: 65%; background: #25D366;"></div>
+                            </div>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar-info">
+                                <span>YouTube</span>
+                                <span>1h 10m</span>
+                            </div>
+                            <div class="bar-wrapper">
+                                <div class="bar-fill" style="width: 45%; background: #FF0000;"></div>
+                            </div>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar-info">
+                                <span>TikTok</span>
+                                <span>55m</span>
+                            </div>
+                            <div class="bar-wrapper">
+                                <div class="bar-fill" style="width: 35%; background: #000000;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gráfica Circular (CSS puro) -->
+                <div class="card donut-card">
+                    <h3>Límite Diario</h3>
+                    <div class="donut-container">
+                        <svg viewBox="0 0 36 36" class="circular-chart">
+                            <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            <path class="circle" stroke-dasharray="75, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            <text x="18" y="20.35" class="percentage">75%</text>
+                        </svg>
+                        <div class="donut-info">
+                            <p><strong>4h 30m</strong> de 6h 00m</p>
+                            <span>¡Casi alcanzas tu meta!</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tips" class="tips container">
+            <div class="section-header">
+                <h2>Consejos de Bienestar</h2>
+                <p>Pequeños cambios para grandes resultados</p>
+            </div>
+            <div class="tips-grid">
+                <div class="card tip-card">
+                    <div class="tip-icon">🌙</div>
+                    <h3>Modo Noche</h3>
+                    <p>Activa el filtro de luz azul 2 horas antes de dormir para mejorar tu descanso.</p>
+                </div>
+                <div class="card tip-card">
+                    <div class="tip-icon">📵</div>
+                    <h3>Zonas Libres</h3>
+                    <p>Establece la mesa del comedor como una zona libre de dispositivos.</p>
+                </div>
+                <div class="card tip-card">
+                    <div class="tip-icon">🧘</div>
+                    <h3>Regla 20-20-20</h3>
+                    <p>Cada 20 minutos, mira algo a 20 pies de distancia durante 20 segundos.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 ZenDigital. Diseñado para tu paz mental.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
